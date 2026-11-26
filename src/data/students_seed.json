@@ -1,0 +1,65 @@
+[
+  {
+    "nim": "250210500014",
+    "full_name": "Asyifa Nur Cahya Kamila",
+    "prodi": "Teknik Komputer",
+    "class_name": "TEKOM A",
+    "angkatan": 2025,
+    "semester": 4,
+    "password_plain": "tekom2026"
+  },
+  {
+    "nim": "250210500034",
+    "full_name": "Warnisyah Armin",
+    "prodi": "Teknik Komputer",
+    "class_name": "TEKOM A",
+    "angkatan": 2025,
+    "semester": 4,
+    "password_plain": "tekom2026"
+  },
+  {
+    "nim": "250210501029",
+    "full_name": "Marshel Andhino S. Gorung",
+    "prodi": "Teknik Komputer",
+    "class_name": "TEKOM B",
+    "angkatan": 2025,
+    "semester": 4,
+    "password_plain": "tekom2026"
+  },
+  {
+    "nim": "240210501001",
+    "full_name": "Andi Pratama Putra",
+    "prodi": "Teknik Komputer",
+    "class_name": "TEKOM A",
+    "angkatan": 2024,
+    "semester": 4,
+    "password_plain": "tekom2026"
+  },
+  {
+    "nim": "240210501002",
+    "full_name": "Siti Nurhaliza Rahman",
+    "prodi": "Teknik Komputer",
+    "class_name": "TEKOM B",
+    "angkatan": 2024,
+    "semester": 4,
+    "password_plain": "tekom2026"
+  },
+  {
+    "nim": "240210501003",
+    "full_name": "Muh. Rifqi Hidayat",
+    "prodi": "Teknik Komputer",
+    "class_name": "TEKOM C",
+    "angkatan": 2024,
+    "semester": 4,
+    "password_plain": "tekom2026"
+  },
+  {
+    "nim": "250209500001",
+    "full_name": "Contoh Akun Prodi Lain (PTIK)",
+    "prodi": "Pendidikan Teknik Informatika & Komputer",
+    "class_name": "PTIK A",
+    "angkatan": 2025,
+    "semester": 4,
+    "password_plain": "ptik2026"
+  }
+]

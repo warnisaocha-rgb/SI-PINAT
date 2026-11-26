@@ -1,0 +1,25 @@
+.print-only-letter {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 16mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print,
+  .topbar,
+  .tour-card {
+    display: none !important;
+  }
+
+  .print-only-letter {
+    display: block !important;
+  }
+}
